@@ -1,0 +1,471 @@
+{
+  "cookies": [
+    {
+      "name": "t",
+      "value": "!0vaFlJER5UsrfIGrfKp9YI2pARkJi5YS8O/yCf8GE+6HiX+CvWWacnC3MzF+OXsuC3USJWIP3jamDQ==",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.lightning.force.com",
+      "path": "/cometd/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "BAYEUX_BROWSER",
+      "value": "e7701mgsesx3fk5urmn6jqbf919ps",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.lightning.force.com",
+      "path": "/cometd/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sfproxy-id",
+      "value": "\"f57ad15dbb0b6d35\"",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.lightning.force.com",
+      "path": "/cometd",
+      "expires": 1774480962.172901,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": 1806009478.674597,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": 1806009478.675031,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "BrowserId",
+      "value": "GYeuGCiQEfGNOkft5cUg4Q",
+      "domain": ".force.com",
+      "path": "/",
+      "expires": 1806009478.67508,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": 1806009479.320588,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": 1806009479.320761,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "BrowserId",
+      "value": "GgPjpiiQEfGZR2W9v7sImw",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1806009479.320808,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:0",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": 1806009480.144861,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:0",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": 1806009480.145017,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "session",
+      "value": "1774473480261",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "inst",
+      "value": "APP_dL",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rememberUn",
+      "value": "false",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1779657480.848478,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "com.salesforce.LocaleInfo",
+      "value": "us",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1779657480.848521,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "oinfo",
+      "value": "c3RhdHVzPUZSRUUmdHlwZT0zJm9pZD0wMERkTDAwMDAwclB2c2I=",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1779657480.848554,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "disco",
+      "value": "dL:00DdL00000rPvsb:005dL00001j609N:3",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "autocomplete",
+      "value": "1",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1779657481.349716,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid",
+      "value": "00DdL00000rPvsb!AQEAQEeB.Bx9ojbNKDbCNWnCaZoY5z52WDoPg5JbYywPcU6F09bFEbfuufBVEbxwO_ardoqxDNb4j12.jtA1TECmqkolgNei",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid_Client",
+      "value": "L00001j609NL00000rPvsb",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "clientSrc",
+      "value": "207.248.52.66",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "oid",
+      "value": "00DdL00000rPvsb",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": 1806009481.349896,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "cvtdt",
+      "value": "SFDC%20Network",
+      "domain": ".c.salesforce.com",
+      "path": "/",
+      "expires": 1809033482.185568,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "v0",
+      "value": "SFDC%20Network%7C%5BSalesforce.com%20App%5D",
+      "domain": ".c.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "v20",
+      "value": "Direct%20Landing",
+      "domain": ".c.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sfdcConsent",
+      "value": "1%2C3%2C4",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1806009482,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "OptanonConsent",
+      "value": "isGpcEnabled=0&datestamp=Wed+Mar+25+2026+15%3A18%3A02+GMT-0600+(Central+Standard+Time)&version=202408.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=a4e547fc-e609-49f8-af0a-748b0a65dce1&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fc.salesforce.com%2Flogin-messages%2Fpromos.html&groups=1%3A1%2C3%3A1%2C4%3A1",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1806009482,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "79eb100099b9a8bf",
+      "value": "3:false:.develop.my.salesforce.com",
+      "domain": ".develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sfdc_lv2",
+      "value": "KxG83Hq8hwmP+QK3xuQy9tn8z4IcfThIUiCvIo/YhFur/Ia3RuL5vEuKA0o480SDk=",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1806009531.253622,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": 1806009533.228133,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": 1806009533.228337,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid",
+      "value": "00DdL00000rPvsb!AQEAQGMFrPVMDo15yPY1C.sPq0JL81gVXnWaJ6RmQim_3.yCZjiyDDpSfivbdE5sKfJo7OegEBqOaAyr3i5AozNAh6cppXb2",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid_Client",
+      "value": "L00001j609NL00000rPvsb",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "clientSrc",
+      "value": "207.248.52.66",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "inst",
+      "value": "APP_dL",
+      "domain": ".force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid_Client",
+      "value": "L00001j609NL00000rPvsb",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "clientSrc",
+      "value": "207.248.52.66",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "79eb100099b9a8bf",
+      "value": "3:false:.develop.lightning.force.com",
+      "domain": ".develop.lightning.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid",
+      "value": "00DdL00000rPvsb!AQEAQLVs1O8w3.9Y37coWiBNCYaOqOaIrog3.7BiQFwNWd_6OaC2m2cwTnVADV59rkjUuSajqr0KzNLKVNnDnHz5kTDiiFdM",
+      "domain": "orgfarm-00ddf24cde-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AEC",
+      "value": "AaJma5ujIWzzziivlCgNC2A5iOEkmSHPH1gjAS_cxlyfhzfPlQuSuolfHA",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1790029487.59756,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-BUCKET",
+      "value": "CEs",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1790029487.597652,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-STRP",
+      "value": "AEEP7gJgY8_jorWDNkBtWB_Svjl-d7JyPjkQgDCgfswNzcVYni_lXgopXyfKTTi-N7b7n-RLtViKnMbs7fMvKrDUWmtOBw18tSGQ",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1774477787.856126,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "NID",
+      "value": "530=GXjE0EG2XSJa9vKr8sP7zA7I--BHhHYqxP0j4XVD_XkwTLGvEYIzKRazRih_x7UBk3EZ0n8iAa1E-Wn1FC60SeKgAdQjI32AA14cNYXmk0z9kyDcGrAbC9mvj5cNb1UfWBM6RY2FqtuMy9jZeRNt-kuHX0UXukJixzrDzydbBSkAqOxejciPa4Qn7mOTj1Dx7O8rwLY37rMpOHk9ICRvM9FEidPpXMSeW2It9uuCvsO_LQ",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1790288687.279819,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "sb_wiz.zpc.gws-wiz.",
+          "value": "{\"0\":[[\"accidente méxico querétaro\",0,[3,362,143],{\"zf\":33,\"zl\":8,\"zp\":{\"gs_ss\":\"1\"}}],[\"anthony martial\",46,[3,362,143],{\"lm\":[],\"zf\":33,\"zh\":\"Anthony Martial\",\"zi\":\"Futbolista francés\",\"zl\":8,\"zp\":{\"gs_ssp\":\"eJzj4tLP1TcoSE7PMzYzYPTiT8wrycjPq1TITSwqyUzMAQCG4gm2\"},\"zs\":\"data:image/jpeg;base64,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\"}],[\"sexta sesion ordinaria\",0,[3,362,143],{\"zf\":33,\"zl\":8,\"zp\":{\"gs_ss\":\"1\"}}],[\"jensen huang agi\",0,[3,362,143],{\"zf\":33,\"zl\":8,\"zp\":{\"gs_ss\":\"1\"}}],[\"nuevos emojis iphone ios 26.4\",0,[3,362,143],{\"zf\":33,\"zl\":8,\"zp\":{\"gs_ss\":\"1\"}}],[\"moses moody lesión\",0,[3,362,143],{\"zf\":33,\"zl\":8,\"zp\":{\"gs_ss\":\"1\"}}],[\"conflicto entre uber y los taxistas\",0,[3,362,143],{\"zf\":33,\"zl\":8,\"zp\":{\"gs_ss\":\"1\"}}],[\"la promesa capítulo 800\",0,[3,362,143],{\"zf\":33,\"zl\":8,\"zp\":{\"gs_ss\":\"1\"}}],[\"tap to pay iphone\",0,[3,362,143],{\"zf\":33,\"zl\":8,\"zp\":{\"gs_ss\":\"1\"}}],[\"apple apple macbook neo a18 pro\",0,[3,362,143],{\"zf\":33,\"zl\":8,\"zp\":{\"gs_ss\":\"1\"}}]],\"1\":{\"ag\":{\"a\":{\"8\":[\"Tendencias de búsquedas\"]}},\"av\":\"-5434441375054189004\",\"q\":\"JzYrNHtaAFihlSDbZWmhnKZwxbA\"}}"
+        }
+      ]
+    },
+    {
+      "origin": "https://orgfarm-00ddf24cde-dev-ed.develop.lightning.force.com",
+      "localStorage": [
+        {
+          "name": "$AuraClientService.token$one:one",
+          "value": "eyJub25jZSI6Imo5R2Y3SFN5eDY3WHhZeXVnOUVqZVM3ek1qQ01xV2t4cGtJYXluRTYzWVFcdTAwM2QiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6IntcInRcIjpcIjAwRGRMMDAwMDAwMDAwMVwiLFwidlwiOlwiMDJHZEwwMDAwMDAwMDAxXCIsXCJhXCI6XCJjYWltYW5zaWduZXJcIn0iLCJjcml0IjpbImlhdCJdLCJpYXQiOjE3NzQ0NzczNTg5OTYsImV4cCI6MH0=..fjdcpFOdbKD_H1EjNuQXeXiBy0xc0AeBKyHIG3_FWQ4="
+        },
+        {
+          "name": "appContextId",
+          "value": "06mdL00000U5DcrQAF"
+        },
+        {
+          "name": "GlobalValueProviders__MUTEX_X",
+          "value": "15017000003d8a97381b084|1774477362626"
+        }
+      ]
+    },
+    {
+      "origin": "https://c.salesforce.com",
+      "localStorage": [
+        {
+          "name": "webactls",
+          "value": "{\"lastvaliddriver\":\"SFDC Network|[Salesforce.com App]\"}"
+        }
+      ]
+    }
+  ]
+}
